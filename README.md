@@ -13,6 +13,7 @@ index.html              Main portfolio page
 css/                    Stylesheets
   global.css            Core styles
   work.css              Work/projects section
+  tally-tile.css        The Tally card's scene (see js/tally-tile.js)
   responsive.css        Media queries
   animations.css        Keyframe animations (replaces animate.css)
   darkmode.css          Dark-mode palette overrides
@@ -22,6 +23,7 @@ js/                     JavaScript
   loaders.js            Scroll-triggered animations and section reveals
   packman-tile.js       The Packman card in Projects: a level that packs itself, drawn live in SVG
   cadence-tile.js       The Cadence card in Projects: a runner crossing a playlist, drawn live on a canvas
+  tally-tile.js         The Tally card in Projects: its sign-in scene (a meal said to Claude becomes food rows), styled by css/tally-tile.css
   loadUncover.js        Page load reveal + image prefetch
   darkmode.js           Dark-mode toggle and persistence
   gallery.js            Photo gallery (GitHub API + GLightbox)
