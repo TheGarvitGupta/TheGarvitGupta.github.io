@@ -81,6 +81,16 @@
 .lb1:hover {
     background-color: #FFCA28;
 }
+/* each card's button lights up in a brighter take on the card's own colour */
+.lb-tally:hover {
+    background-color: #1FBF85;
+}
+.lb-cadence:hover {
+    background-color: #6A4DE6;
+}
+.lb-packman:hover {
+    background-color: #D6305F;
+}
 .lb4:hover {
     background-color: #37474F;
 }

@@ -291,6 +291,27 @@ html.dark-mode .submit-parent:hover {
 html.dark-mode .lb1:hover {
     background-color: #FFCA28;
 }
+html.dark-mode .lb-tally:hover {
+    background-color: #1FBF85;
+}
+html.dark-mode .lb-cadence:hover {
+    background-color: #6A4DE6;
+}
+html.dark-mode .lb-packman:hover {
+    background-color: #D6305F;
+}
+/* on those three the words and arrow go white, as they are on the light page */
+html.dark-mode .lb-tally:hover .lede-button-text,
+html.dark-mode .lb-cadence:hover .lede-button-text,
+html.dark-mode .lb-packman:hover .lede-button-text {
+    color: #fff;
+}
+html.dark-mode .lb-tally:hover .lede-button-arrow,
+html.dark-mode .lb-cadence:hover .lede-button-arrow,
+html.dark-mode .lb-packman:hover .lede-button-arrow {
+    -webkit-filter: none;
+    filter: none;
+}
 html.dark-mode .lb4:hover {
     background-color: #37474F;
 }
